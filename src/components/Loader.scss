@@ -1,0 +1,26 @@
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f7faff;
+}
+
+.loader {
+  display: flex;
+  gap: 6px;
+  align-items: center; // Vertical centering of bars
+}
+
+.bar {
+  width: 12px;
+  border-radius: 8px;
+  background: linear-gradient(
+    180deg,
+    #BCE8FF 0%,
+    #DAF4FFF0 35%,
+    #BFD8FFE4 65%,
+    #A4BCFFD9 100%
+  );
+  transition: opacity 0.1s ease-in-out;
+}
