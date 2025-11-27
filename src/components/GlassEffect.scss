@@ -3,42 +3,59 @@
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  padding: 40px;
+  min-width: 100vw;
 }
 
 .text-wrapper {
   position: relative;
   display: inline-block;
+  max-width: 900px;
 }
 
 .text {
-  font-size: 72px;
-  font-weight: 700;
-  color: #ffffff;
+  font-size: 30px;
+  font-weight: 400;
+  color: #000000;
   margin: 0;
   padding: 40px 60px;
-  text-align: center;
+  text-align: left;
   position: relative;
   z-index: 1;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.2;
+  word-spacing: 0.3em;
 }
 
 .glass-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 50%; // Cover top half of text
-  background: rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-radius: 16px 16px 0 0;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-bottom: none;
-  box-shadow:
-    0 4px 6px rgba(0, 0, 0, 0.1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.5);
-  z-index: 2;
-  pointer-events: none;
+  top: 46%;
+    left: 51%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 36px;
+    width: 186px;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), inset -1px 1px 0 rgba(255, 255, 255, 0.8);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.logo-icon {
+  width: 13px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  font-size: 12px;
+  font-weight: 800;
+  color: #202934;
+  white-space: nowrap;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

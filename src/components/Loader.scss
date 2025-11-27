@@ -2,14 +2,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  min-width: 100vw;
   min-height: 100vh;
-  background: #f7faff;
 }
 
 .loader {
   display: flex;
   gap: 6px;
-  align-items: center; // Vertical centering of bars
+  align-items: center;
 }
 
 .bar {

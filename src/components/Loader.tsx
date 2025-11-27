@@ -3,16 +3,15 @@ import './Loader.scss';
 
 // Frame sequence: which bars are visible in each frame
 const frames = [
-  [4],           // Frame 1: only middle bar
-  [3, 4, 5],     // Frame 2: middle 3 bars
-  [2, 3, 4, 5, 6],   // Frame 3: middle 5 bars
-  [1, 2, 3, 4, 5, 6, 7],  // Frame 4: middle 7 bars
-  [0, 1, 2, 3, 4, 5, 6, 7, 8],  // Frame 5: all 9 bars
-  [1, 2, 3, 4, 5, 6, 7, 8],  // Frame 6: 8 bars (no first)
-  [2, 3, 4, 5, 6, 7, 8],   // Frame 7: 7 bars
-  [3, 4, 5, 6, 7],   // Frame 8: 5 bars
-  [4, 5, 6],     // Frame 9: 3 bars
-  [5],           // Frame 10: one bar
+  [0],
+  [0,1],
+  [0,1,2,3],
+  [0,1,2,3,4,5],
+  [0,1,2,3,4,5,6,7,8],
+  [2,3,4,5,6,7,8],
+  [4,5,6,7,8],
+  [6,7,8],
+  [8]
 ];
 
 // Bar heights in pixels (from Figma design)
